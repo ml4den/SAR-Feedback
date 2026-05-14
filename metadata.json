@@ -1,0 +1,6 @@
+{
+  "name": "SAR Email Generator",
+  "description": "An app to help job seekers generate a Subject Access Request (SAR) email to get interview notes, scores, and feedback after a job rejection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
